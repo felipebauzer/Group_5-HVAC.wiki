@@ -6,7 +6,7 @@ The members of group 5 include:
 •	Luiz Felipe Bauzer de Oliveira
 
 Title of Selected Project:
-•	HVAC System
+HVAC System
 
 Brief Description:
 HVAC stands for Heating, Ventilation, and Air Conditioning. HVAC refers to the different systems used for moving air between indoor and outdoor areas, along with heating and cooling and we are particularly interested in creating the HVAC of a ship.
