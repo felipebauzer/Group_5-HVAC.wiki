@@ -1,5 +1,4 @@
 Welcome to the Group_5-HVAC wiki!
-Welcome to the Group_5-HVAC wiki!
 The members of group 5 include: 
 •	Nwafor Ogechukwu (Alexia102)
 •	Mehmet Anil Gurlek
