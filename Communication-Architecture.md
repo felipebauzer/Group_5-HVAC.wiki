@@ -1,1 +1,1 @@
-![WhatsApp Image 2022-03-27 at 3 10 35 PM](https://user-images.githubusercontent.com/53340837/160282984-7c69063f-5abd-4489-a4eb-1e0ed9837b2a.jpeg)
+![Communication Architecture - HVAC (1)](https://user-images.githubusercontent.com/100304165/160383774-cdeebef3-7453-46e4-b477-66bbdd769897.jpg)
